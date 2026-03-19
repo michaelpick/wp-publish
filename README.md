@@ -4,7 +4,7 @@ A Claude Code skill for managing WordPress.com sites from local markdown files.
 
 Write in Obsidian, vim, or any editor. Claude handles the rest: metadata, block markup, publishing, and sync — all via the WordPress.com MCP.
 
-**[See it in action](https://agentpress4.wordpress.com)** | **[Get Started](https://agentpress4.wordpress.com/get-started/)**
+**[See it in action](https://wppublish.blog)** | **[Get Started](https://wppublish.blog/get-started/)**
 
 ## Install
 
@@ -46,7 +46,7 @@ Design stays on WordPress.com — themes, CSS, layout. Content stays in your fil
 ## Examples
 
 - `examples/sample-site/` — minimal starter site
-- `examples/wp-publish-site/` — the actual site built with this skill during development ([live](https://agentpress4.wordpress.com))
+- `examples/wp-publish-site/` — the actual site built with this skill during development ([live](https://wppublish.blog))
 
 ## Requirements
 
@@ -56,7 +56,7 @@ Design stays on WordPress.com — themes, CSS, layout. Content stays in your fil
 
 ## Background
 
-Built during an Automattic support rotation in March 2026 by [Michael Pick](https://github.com/michaelpick) (content designer) and Claude (AI, running in Claude Code). Read the full story: [Building This Site](https://agentpress4.wordpress.com/2026/03/17/building-this-site/).
+Built during an Automattic support rotation in March 2026 by [Michael Pick](https://github.com/michaelpick) (content designer) and Claude (AI, running in Claude Code). Read the full story: [Building This Site](https://wppublish.blog/2026/03/17/building-this-site/).
 
 ## License
 
