@@ -1,0 +1,7 @@
+.env
+.wp-media-map.json
+*.remote.md
+.obsidian/
+*.png
+*.jpg
+*.webp

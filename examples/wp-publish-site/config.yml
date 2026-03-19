@@ -1,0 +1,20 @@
+site:
+  url: agentpress4.wordpress.com
+  name: "agentpress"
+  tagline: "Your site in markdown. Your agent does the rest."
+
+theme: pub/beep
+
+navigation:
+  - label: Home
+    url: /
+  - label: About
+    url: /about
+  - label: Get Started
+    url: /get-started
+  - label: Blog
+    url: /blog
+
+sync:
+  media_strategy: upload_and_map
+  default_status: draft

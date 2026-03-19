@@ -1,0 +1,19 @@
+site:
+  url: SITE_URL_HERE
+  name: "My Site"
+  tagline: "Managed by markdown and agents"
+
+# Theme slug — change via "set my theme to ..." or browse at wordpress.com
+theme: flavor-flavor
+
+# Site navigation menu
+navigation:
+  - label: Home
+    url: /
+  - label: Blog
+    url: /blog
+
+# Sync settings
+sync:
+  media_strategy: upload_and_map    # keep local image paths, map to WP URLs on push
+  default_status: draft             # new posts start as drafts unless frontmatter says otherwise

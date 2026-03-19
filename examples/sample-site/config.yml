@@ -1,0 +1,18 @@
+site:
+  url: example.wordpress.com
+  name: "My Markdown Site"
+  tagline: "Written locally, published globally"
+
+theme: flavor-flavor
+
+navigation:
+  - label: Home
+    url: /
+  - label: About
+    url: /about
+  - label: Blog
+    url: /blog
+
+sync:
+  media_strategy: upload_and_map
+  default_status: draft
